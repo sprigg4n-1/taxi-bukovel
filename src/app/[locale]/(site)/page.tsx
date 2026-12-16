@@ -6,7 +6,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 import AutosSection from "@/sections/autos/AutosSection";
 import ContactsSection from "@/sections/contacts/ContactsSection";
 import DestinationsSection from "@/sections/destinations/DestinationsSection";
-// import FaqSection from "@/sections/faq/FaqSection";
+import FaqSection from "@/sections/faq/FaqSection";
 import HeroSection from "@/sections/hero/HeroSection";
 import WhyWeSection from "@/sections/why-we/WhyWeSection";
 
@@ -40,7 +40,7 @@ export default async function Home({
       <DestinationsSection />
       <AutosSection />
       <WhyWeSection />
-      {/* <FaqSection /> */}
+      <FaqSection />
       <ContactsSection />
     </main>
   );

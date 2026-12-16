@@ -86,12 +86,12 @@ const MainHeader = () => {
                 >
                   {t("whyWe")}
                 </Link>
-                {/* <Link
+                <Link
                   className="text-[14px] md:text-[16px] text-white/70 hover:text-white duration-300 ease-in-out"
                   href={"#faq"}
                 >
                   {t("faq")}
-                </Link> */}
+                </Link>
                 <Link
                   className="text-[14px] md:text-[16px] text-white/70 hover:text-white duration-300 ease-in-out"
                   href={"#contacts"}

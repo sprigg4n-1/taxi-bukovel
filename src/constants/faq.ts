@@ -3,7 +3,6 @@ export const faqItems = [
   "order",
   "night",
   "group",
-  "childSeat",
   "luggage",
   "payment",
 ] as const;

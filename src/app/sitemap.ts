@@ -3,7 +3,7 @@ import { routing } from "@/i18n/routing";
 import { LOCALE_TO_HREFLANG, SITE_URL } from "@/constants/seo";
 
 // Bump when page content meaningfully changes.
-const LAST_MODIFIED = "2026-10-03";
+const LAST_MODIFIED = "2026-12-16";
 
 const sitemap = (): MetadataRoute.Sitemap =>
   routing.locales.map((locale) => ({
