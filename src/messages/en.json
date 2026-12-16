@@ -111,6 +111,10 @@
         "q": "Can I book a transfer for a group?",
         "a": "Yes. The Renault Trafic seats up to 8 passengers with luggage, the BMW 320 up to 4."
       },
+      "childSeat": {
+        "q": "Do you have a child seat?",
+        "a": "Yes, child seats are available. Please mention it when booking."
+      },
       "luggage": {
         "q": "Can you take skis and snowboards?",
         "a": "Yes, there is room for skis, snowboards and suitcases. Luggage is free of charge."
