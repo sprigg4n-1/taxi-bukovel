@@ -79,7 +79,7 @@ const FixedContact = () => {
       <Link
         href={`tel:${PHONE_NUMBER}`}
         className={`group fixed z-60 bottom-5 right-5 sm:hidden size-16 bg-accent rounded-full flex items-center justify-center transition-opacity duration-300 ${visibilityClass}`}
-        onClick={() => trackEvent(GA_EVENT.call)}
+        onClick={() => trackEvent(GA_EVENT.call, { placement: "fixed" })}
       >
         <RotatingLabel text={t("rotatingCall")} />
         <Phone className="relative z-10 size-6 text-white" />
@@ -89,7 +89,7 @@ const FixedContact = () => {
         target="_blank"
         rel="noopener noreferrer"
         className={`group fixed z-60 hidden sm:flex bottom-8 right-8 lg:bottom-12 lg:right-12 xl:bottom-14 xl:right-14 size-16 lg:size-24 bg-blue-500 rounded-full items-center justify-center transition-opacity duration-300 ${visibilityClass}`}
-        onClick={() => trackEvent(GA_EVENT.telegram)}
+        onClick={() => trackEvent(GA_EVENT.telegram, { placement: "fixed" })}
       >
         <RotatingLabel text={t("rotatingTelegram")} />
         <MessageCircleMoreIcon className="relative z-10 size-6 lg:size-8 text-white" />

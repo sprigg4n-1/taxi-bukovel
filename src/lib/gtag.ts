@@ -5,6 +5,9 @@ export const GA_EVENT = {
 
 export type GaEventName = (typeof GA_EVENT)[keyof typeof GA_EVENT];
 
+// Which block a contact button sits in, sent as the `placement` event param.
+export type ContactPlacement = "hero" | "contacts" | "footer" | "fixed";
+
 export const trackEvent = (
   eventName: GaEventName,
   params?: Record<string, unknown>,

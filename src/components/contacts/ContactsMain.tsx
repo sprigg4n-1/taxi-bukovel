@@ -23,10 +23,10 @@ const ContactsMain = () => {
           <div className="flex-1 flex flex-col items-center gap-3 sm:gap-5">
             <p className="flex items-center gap-2 text-primary">
               <Phone className="size-8" />
-              <PhoneLink className="text-[16px] md:text-[18px] lg:text-[20px] font-bold" />
+              <PhoneLink className="text-[16px] md:text-[18px] lg:text-[20px] font-bold" placement="contacts" />
             </p>
-            <CallButton />
-            <LinkToTelegramButton />
+            <CallButton placement="contacts" />
+            <LinkToTelegramButton placement="contacts" />
           </div>
 
           <div className="w-full sm:w-1/2 md:w-3/5">

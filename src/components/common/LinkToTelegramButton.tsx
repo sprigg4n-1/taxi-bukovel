@@ -4,9 +4,9 @@ import { useTranslations } from "next-intl";
 import Link from "next/link";
 
 import { TELEGRAM_LINK } from "@/constants/links";
-import { GA_EVENT, trackEvent } from "@/lib/gtag";
+import { GA_EVENT, trackEvent, type ContactPlacement } from "@/lib/gtag";
 
-const LinkToTelegramButton = () => {
+const LinkToTelegramButton = ({ placement }: { placement: ContactPlacement }) => {
   const t = useTranslations("button");
 
   return (
@@ -15,7 +15,7 @@ const LinkToTelegramButton = () => {
       href={TELEGRAM_LINK}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={() => trackEvent(GA_EVENT.telegram)}
+      onClick={() => trackEvent(GA_EVENT.telegram, { placement })}
     >
       {t("telegram")}
     </Link>

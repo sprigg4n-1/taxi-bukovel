@@ -65,10 +65,10 @@ const MainFooter = () => {
             <div className="flex flex-col gap-4 md:gap-6 items-center">
               <p className="hidden md:flex items-center gap-2 text-accent">
                 <Phone className="size-6" />
-                <PhoneLink className="text-[16px] md:text-[18px] lg:text-[20px] font-bold" />
+                <PhoneLink className="text-[16px] md:text-[18px] lg:text-[20px] font-bold" placement="footer" />
               </p>
-              <CallButton />
-              <LinkToTelegramButton />
+              <CallButton placement="footer" />
+              <LinkToTelegramButton placement="footer" />
               <p className="flex items-center gap-1 text-[12px] sm:text-[14px] lg:text-[16px] text-white">
                 <Clock className="size-3 md:size-4 lg:size-5" />
                 <span>{t("footer.workingHours")}</span>

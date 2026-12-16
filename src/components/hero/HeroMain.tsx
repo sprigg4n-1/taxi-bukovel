@@ -24,12 +24,12 @@ const HeroMain = () => {
         <div className="hidden sm:flex flex-col items-center sm:gap-8 lg:gap-10 text-white">
           <p className="flex items-center gap-2 text-accent">
             <Phone className="size-8" />
-            <PhoneLink className="text-[16px] md:text-[18px] lg:text-[20px] font-bold" />
+            <PhoneLink className="text-[16px] md:text-[18px] lg:text-[20px] font-bold" placement="hero" />
           </p>
-          <LinkToTelegramButton />
+          <LinkToTelegramButton placement="hero" />
         </div>
 
-        <CallButton />
+        <CallButton placement="hero" />
       </div>
     </BaseContainer>
   );
