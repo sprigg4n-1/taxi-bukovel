@@ -8,7 +8,7 @@ const NotFound = () => {
   const t = useTranslations("notFound");
 
   return (
-    <main className="flex-1 my-12.5 sm:my-16 lg:my-25">
+    <main className="flex-1 flex items-center justify-center py-12.5">
       <BaseContainer>
         <div className="flex flex-col items-center gap-4 text-center">
           <MainTitle title={t("title")} />

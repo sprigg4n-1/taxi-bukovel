@@ -11,17 +11,13 @@ import {
   GSC_VERIFICATION,
   THEME_COLOR,
 } from "@/constants/seo";
-import { buildPageMetadata } from "@/lib/metadata";
 import { PHONE_NUMBER } from "@/constants/links";
 import { destinationRoutes } from "@/constants/destinations";
 
 import { GoogleAnalytics } from "@next/third-parties/google";
 
-import MainHeader from "@/components/header/MainHeader";
-import MainFooter from "@/components/footer/MainFooter";
 
 import "../globals.css";
-import FixedContact from "@/components/common/FixedContact";
 import ogImageSrc from "@/images/og.png";
 
 const inter = Inter({
@@ -44,15 +40,14 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "metadata" });
+  // Page-specific metadata (title, canonical, OG) lives in page.tsx; this is
+  // the fallback that not-found pages get, with no canonical pointing home.
+  const tNotFound = await getTranslations({ locale, namespace: "notFound" });
 
   return {
-    ...buildPageMetadata({
-      locale,
-      title: t("title"),
-      description: t("description"),
-      getPath: () => "",
-    }),
+    metadataBase: new URL(SITE_URL),
+    title: `${tNotFound("title")} | Taxi Bukovel`,
+    description: tNotFound("text"),
     ...(GSC_VERIFICATION && { verification: { google: GSC_VERIFICATION } }),
   };
 }
@@ -153,10 +148,7 @@ export default async function LocaleLayout({
           }}
         />
         <NextIntlClientProvider>
-          <MainHeader />
           {children}
-          <FixedContact />
-          <MainFooter />
         </NextIntlClientProvider>
         <GoogleAnalytics gaId={GA_ID} />
       </body>
