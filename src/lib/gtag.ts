@@ -1,6 +1,7 @@
 export const GA_EVENT = {
   call: "call_click",
   telegram: "telegram_click",
+  faqOpen: "faq_open",
 } as const;
 
 export type GaEventName = (typeof GA_EVENT)[keyof typeof GA_EVENT];

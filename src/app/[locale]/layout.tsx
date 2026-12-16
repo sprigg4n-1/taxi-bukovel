@@ -11,7 +11,7 @@ import {
   GSC_VERIFICATION,
   THEME_COLOR,
 } from "@/constants/seo";
-import { PHONE_NUMBER } from "@/constants/links";
+import { PHONE_NUMBER, TELEGRAM_LINK } from "@/constants/links";
 import { destinationRoutes } from "@/constants/destinations";
 
 import { GoogleAnalytics } from "@next/third-parties/google";
@@ -80,6 +80,14 @@ export default async function LocaleLayout({
     image: `${SITE_URL}${ogImageSrc.src}`,
     telephone: PHONE_NUMBER,
     url: `${SITE_URL}/${locale}`,
+    sameAs: [TELEGRAM_LINK],
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "reservations",
+      telephone: PHONE_NUMBER,
+      url: TELEGRAM_LINK,
+      availableLanguage: ["uk", "en"],
+    },
     address: {
       "@type": "PostalAddress",
       addressLocality: tLocations("tatariv"),

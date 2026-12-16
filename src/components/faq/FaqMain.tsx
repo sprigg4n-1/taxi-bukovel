@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import BaseContainer from "../common/BaseContainer";
 import MainTitle from "../common/MainTitle";
 import { faqItems } from "@/constants/faq";
+import FaqItem from "./FaqItem";
 
 const FaqMain = () => {
   const t = useTranslations("faq");
@@ -33,22 +34,12 @@ const FaqMain = () => {
 
         <div className="mx-auto flex w-full max-w-220 flex-col gap-3">
           {faqItems.map((id) => (
-            <details
+            <FaqItem
               key={id}
-              className="group rounded-2xl border border-border bg-card p-4"
-            >
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 [&::-webkit-details-marker]:hidden">
-                <h3 className="text-[14px] sm:text-[16px] lg:text-[20px] font-bold text-primary">
-                  {t(`items.${id}.q`)}
-                </h3>
-                <span className="text-accent transition-transform group-open:rotate-180">
-                  ▾
-                </span>
-              </summary>
-              <p className="mt-3 text-[12px] sm:text-[14px] lg:text-[16px] text-muted-foreground">
-                {t(`items.${id}.a`)}
-              </p>
-            </details>
+              id={id}
+              question={t(`items.${id}.q`)}
+              answer={t(`items.${id}.a`)}
+            />
           ))}
         </div>
       </div>
